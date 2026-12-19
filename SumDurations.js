@@ -41,37 +41,36 @@ function SumDurations() {
       <h5><a href="https://github.com/dirkarnez/airport/blob/main/SumDurations.js" target="_blank">SumDurations</a></h5>
       <br/>
       <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-          {durations.map((duration, index) => (
-            <div key={index} style={{ display: 'flex', gap: '8px' }}>
-              <input
-                type="text"
-                value={duration}
-                placeholder="hh:mm:ss"
-                onChange={(e) => handleUpdate(index, e.target.value)}
-                style={{ padding: '6px', flex: 1, fontFamily: 'monospace' }}
-              />
-              <button
-                type="button"
-                onClick={() => handleRemove(index)}
-                aria-label="Remove duration"
-              >
-                ✕
-              </button>
-            </div>
-          ))}
-        </div>
+        {durations.map((duration, index) => (
+          <div key={index} style={{ display: 'flex', gap: '8px' }}>
+            <input
+              type="text"
+              value={duration}
+              placeholder="hh:mm:ss"
+              onChange={(e) => handleUpdate(index, e.target.value)}
+              style={{ padding: '6px', flex: 1, fontFamily: 'monospace' }}
+            />
+            <button
+              type="button"
+              onClick={() => handleRemove(index)}
+              aria-label="Remove duration"
+            >
+              ✕
+            </button>
+          </div>
+        ))}
+      </div>
   
-        <button
-          type="button"
-          onClick={handleAdd}
-          style={{ marginTop: '12px', padding: '6px 12px', cursor: 'pointer' }}
-        >
-          + Add Duration
-        </button>
+      <button
+        type="button"
+        onClick={handleAdd}
+        style={{ marginTop: '12px', padding: '6px 12px', cursor: 'pointer' }}
+      >
+        + Add Duration
+      </button>
   
-        <div style={{ marginTop: '16px', fontSize: '1.2rem' }}>
-          <strong>Total:</strong> <code>{total}</code>
-        </div>
+      <div style={{ marginTop: '16px', fontSize: '1.2rem' }}>
+        <strong>Total:</strong> <code>{total}</code>
       </div>
     </React.Fragment>
   )
