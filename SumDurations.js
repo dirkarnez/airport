@@ -18,7 +18,7 @@ const sumDurations = (durations) =>
     .slice(11, 19);
 
 function SumDurations() {
-  const [durations, setDurations] = useState([]);
+  const [durations, setDurations] = React.useState([]);
 
   const handleUpdate = (index, value) => {
     setDurations((prev) =>
