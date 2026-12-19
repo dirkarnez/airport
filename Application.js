@@ -177,6 +177,14 @@ function Application({ entryPoints }) {
                   </div>
             </div>
           </div>
+
+          <div className="row">
+            <div className="col">
+                  <div style={{border: "solid", padding: "1rem"}}>
+                        <SumDurations/>
+                  </div>
+            </div>
+          </div>
                         
           <div className="row">
             <div className="col">
