@@ -18,7 +18,7 @@ const sumDurations = (durations) =>
     .slice(11, 19);
 
 function SumDurations() {
-  const [durations, setDurations] = React.useState([]);
+  const [ durations, setDurations ] = React.useState([]);
 
   const handleUpdate = (index, value) => {
     setDurations((prev) =>
@@ -52,6 +52,7 @@ function SumDurations() {
             />
             <button
               type="button"
+              className="btn btn-primary"
               onClick={() => handleRemove(index)}
               aria-label="Remove duration"
             >
@@ -63,6 +64,7 @@ function SumDurations() {
   
       <button
         type="button"
+        className="btn btn-primary"
         onClick={handleAdd}
         style={{ marginTop: '12px', padding: '6px 12px', cursor: 'pointer' }}
       >
